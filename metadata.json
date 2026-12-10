@@ -1,0 +1,6 @@
+{
+  "name": "Explainable AI Adaptive Tutor",
+  "description": "Personalized adaptive learning platform with transparent rule-based recommendations, explainable analytics, interactive quizzes, and role-based portals for students, parents, and teachers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
